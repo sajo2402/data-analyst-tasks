@@ -13,7 +13,7 @@ print("Count:", len(primes))
 
 secret = 37
 attempt_count = 0
-for attempt in range(1, 6):
+while attempt_count < 5:
     text = input("Guess: ").strip()
     if not text.isdigit():
         print("Enter digits only")
@@ -27,5 +27,5 @@ for attempt in range(1, 6):
         print("Too high")
     else:
         print("Too low")
-else:
+if attempt_count == 5 and guess != secret:
     print("The number was", secret)

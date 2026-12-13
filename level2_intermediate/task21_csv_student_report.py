@@ -25,6 +25,6 @@ with open("results.csv", "w", newline="", encoding="utf-8") as file:
     writer.writeheader()
     writer.writerows(rows)
 for row in rows:
-    print(row["name"], f'{row["average"]:.2f}'.rstrip('0').rstrip('.') if '.' in f'{row["average"]:.2f}' else f'{row["average"]:.2f}', row["result"])
+    print(row["name"], row["average"], row["result"])
 topper = max(rows, key=lambda row: row["average"])
 print("Topper:", topper["name"])

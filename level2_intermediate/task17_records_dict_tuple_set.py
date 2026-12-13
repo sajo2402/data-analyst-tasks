@@ -2,9 +2,9 @@
 scores = {'Asha': [80,90,70], 'Ravi': [65,75,85], 'Meena': [92,88,95]}
 averages = {}
 for name, marks in scores.items():
-    average = sum(marks) / len(marks)
+    average = round(sum(marks) / len(marks), 2)
     averages[name] = average
-    print(f"{name} {average:.2f}")
+    print(f"{name} {average}")
 topper = max(averages, key=averages.get)
 print("Topper:", topper)
 

@@ -18,9 +18,11 @@ inventory = {
     'bag': {'price':750,'qty':8},
     'bottle': {'price':120,'qty':30}
 }
-total_value = sum(details['price'] * details['qty'] for details in inventory.values())
-print("Total stock value:", total_value)
-print("Low stock:", [name for name, details in inventory.items() if details['qty'] < 20])
+item_values = [details['price'] * details['qty'] for details in inventory.values()]
+total_value = sum(item_values)
+print(f"Stock value: {' + '.join(str(value) for value in item_values)} = {total_value}")
+low_stock = [name for name, details in inventory.items() if details['qty'] < 20]
+print("Low stock:", ", ".join(low_stock))
 for details in inventory.values():
     if details['price'] > 100:
         details['price'] *= 0.90

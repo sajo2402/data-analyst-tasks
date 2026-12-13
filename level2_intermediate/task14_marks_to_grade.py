@@ -1,13 +1,11 @@
 """Convert marks and attendance into a grade and eligibility result."""
-marks = int(input("Marks: "))
-attendance = float(input("Attendance %: "))
+marks = int(input())
+attendance = float(input())
 if marks < 0 or marks > 100:
-    print("Invalid marks")
+    print(f"Marks: {marks} Attendance: {attendance:g} -> Invalid marks")
 else:
     if attendance < 75:
-        grade = "F" if marks < 50 else ("O" if marks >= 90 else "A" if marks >= 80 else "B" if marks >= 70 else "C" if marks >= 60 else "D")
-        print("Grade", grade)
-        print("Detained (low attendance)")
+        print(f"Marks: {marks} Attendance: {attendance:g} -> Detained (low attendance)")
     else:
         if marks >= 90:
             grade = "O"
@@ -21,5 +19,4 @@ else:
             grade = "D"
         else:
             grade = "F"
-        print("Grade", grade)
-        print("Eligible")
+        print(f"Marks: {marks} Attendance: {attendance:g} -> Grade {grade}, Eligible")

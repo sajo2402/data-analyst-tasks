@@ -12,12 +12,12 @@ def read_scores(path):
                     valid.append(int(text))
                 except ValueError:
                     skipped += 1
+        average = sum(valid) / len(valid) if valid else 0
+        print(f"Valid: {valid} | Average: {average:.2f} | Skipped: {skipped}")
     except FileNotFoundError:
         print(f"File not found: {path}")
     finally:
         print("Done reading")
-    average = sum(valid) / len(valid) if valid else 0
-    print(f"Valid: {valid} | Average: {average:.2f} | Skipped: {skipped}")
 
 with open("scores.txt", "w", encoding="utf-8") as file:
     file.write("80\n90\nabc\n75\n60\n\n")

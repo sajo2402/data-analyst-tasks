@@ -6,7 +6,7 @@ month_totals = sales.sum(axis=0)
 overall_mean = sales.mean()
 std = sales.std()
 flat_index = sales.argmax()
-max_position = np.unravel_index(flat_index, sales.shape)
+max_position = tuple(int(index) for index in np.unravel_index(flat_index, sales.shape))
 cumulative = np.cumsum(sales, axis=1)
 stores_above_average = np.where(store_totals > store_totals.mean())[0]
 print("Store totals:", store_totals)
