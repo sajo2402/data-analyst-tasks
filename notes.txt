@@ -1,0 +1,6 @@
+Python is easy
+Data analysis is useful
+Lists are versatile
+Functions improve reuse
+Practice makes progress
+NumPy handles arrays

@@ -1,0 +1,10 @@
+"""Student Profile Card: read student details and show their types."""
+name = input("Name: ")
+age = input("Age: ")
+city = input("City: ")
+language = input("Favourite language: ")
+print("--- Student Profile ---")
+print(f"Name : {name} ({type(name).__name__})")
+print(f"Age : {age} ({type(age).__name__})")
+print(f"City : {city} ({type(city).__name__})")
+print(f"Favourite language : {language} ({type(language).__name__})")
