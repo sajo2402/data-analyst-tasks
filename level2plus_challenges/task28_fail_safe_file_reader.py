@@ -1,0 +1,25 @@
+"""Read a score file while safely skipping bad values and missing files."""
+def read_scores(path):
+    valid = []
+    skipped = 0
+    try:
+        with open(path, "r", encoding="utf-8") as file:
+            for line in file:
+                text = line.strip()
+                try:
+                    if text == "":
+                        raise ValueError
+                    valid.append(int(text))
+                except ValueError:
+                    skipped += 1
+    except FileNotFoundError:
+        print(f"File not found: {path}")
+    finally:
+        print("Done reading")
+    average = sum(valid) / len(valid) if valid else 0
+    print(f"Valid: {valid} | Average: {average:.2f} | Skipped: {skipped}")
+
+with open("scores.txt", "w", encoding="utf-8") as file:
+    file.write("80\n90\nabc\n75\n60\n\n")
+read_scores("scores.txt")
+read_scores("missing_scores.txt")
