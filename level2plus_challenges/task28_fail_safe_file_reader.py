@@ -1,4 +1,5 @@
 """Read a score file while safely skipping bad values and missing files."""
+# Invalid and empty lines count as skipped records.
 def read_scores(path):
     valid = []
     skipped = 0

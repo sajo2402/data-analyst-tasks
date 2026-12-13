@@ -1,6 +1,7 @@
 """Reusable utility functions for prime checks, sequences, and statistics."""
 import statistics
 
+# Each helper is independent so it can also be tested directly.
 def is_prime(n):
     """Return True if n is prime; otherwise return False."""
     if n < 2:

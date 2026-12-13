@@ -1,5 +1,6 @@
 """Run several NumPy random number experiments."""
 import numpy as np
+# A fixed seed makes the experiment repeatable.
 np.random.seed(42)
 dice = np.random.randint(1, 7, size=100)
 counts = np.bincount(dice)[1:]

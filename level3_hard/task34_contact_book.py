@@ -1,4 +1,5 @@
 """Manage contacts in a text file using a menu."""
+# Names are compared without case so duplicates cannot differ only by capitalization.
 CONTACTS_FILE = "contacts.txt"
 
 def load_contacts():

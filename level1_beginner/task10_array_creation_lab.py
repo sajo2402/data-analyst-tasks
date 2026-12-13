@@ -1,6 +1,7 @@
 """Explore NumPy array creation and array metadata."""
 import numpy as np
 
+# Store the examples together so their metadata can be printed consistently.
 arrays = {
     "array": np.array([4, 8, 15, 16, 23, 42]),
     "zeros": np.zeros((3, 4)),

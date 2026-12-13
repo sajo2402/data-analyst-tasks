@@ -1,6 +1,6 @@
 Python is easy
-Data analysis is useful
-Lists are versatile
-Functions improve reuse
-Practice makes progress
-NumPy handles arrays
+Data is power
+Lists are useful
+Code saves time
+Practice daily
+Keep learning always

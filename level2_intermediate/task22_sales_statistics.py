@@ -1,5 +1,6 @@
 """Calculate NumPy statistics for a 4x3 sales array."""
 import numpy as np
+# Axis 1 summarizes each store, while axis 0 summarizes each month.
 sales = np.array([[120,135,150],[98,110,105],[200,180,220],[75,90,85]])
 store_totals = sales.sum(axis=1)
 month_totals = sales.sum(axis=0)

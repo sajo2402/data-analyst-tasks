@@ -1,5 +1,6 @@
 """Classify an integer as positive/negative/zero and for divisibility and parity."""
-number = int(input("Enter an integer: "))
+# The sign, parity, and divisibility checks are independent.
+number = int(input())
 if number > 0:
     print("Positive")
 elif number < 0:

@@ -1,0 +1,10 @@
+Sales Data Analysis Report
+==========================
+Valid sales: 24
+Bad rows skipped: 2
+Total revenue: $5,795,650.00
+Best month by revenue: Mar
+Best region by revenue: East
+Product with highest units sold: Mouse
+Average revenue per sale: $241,485.42
+Revenue standard deviation: $242,334.83

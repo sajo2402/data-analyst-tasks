@@ -1,6 +1,7 @@
 """Analyze paragraph text and maintain a small inventory dictionary."""
 import string
 
+# Remove punctuation before splitting so words count cleanly.
 paragraph = input("Enter paragraph: ")
 clean = paragraph.lower().translate(str.maketrans('', '', string.punctuation))
 words = clean.split()

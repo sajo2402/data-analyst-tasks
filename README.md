@@ -1,6 +1,6 @@
 # Data Analyst Tasks
 
-A collection of 35 beginner, intermediate, challenge, and hard Python/NumPy programming tasks.
+A collection of 36 beginner, intermediate, challenge, hard, and capstone Python/NumPy tasks.
 
 ## Folder structure
 
@@ -8,6 +8,7 @@ A collection of 35 beginner, intermediate, challenge, and hard Python/NumPy prog
 - `level2_intermediate/` — Tasks 12-24
 - `level2plus_challenges/` — Tasks 25-29
 - `level3_hard/` — Tasks 30-35
+- `level4_capstone/` — Task 36, a CSV sales analysis project
 
 ## Setup and run
 
@@ -15,6 +16,9 @@ A collection of 35 beginner, intermediate, challenge, and hard Python/NumPy prog
 pip install -r requirements.txt
 python path/to/task.py
 ```
+
+Run the capstone with `python level4_capstone/sales_analysis.py`. It reads
+`level4_capstone/sales.csv` and writes `level4_capstone/report.txt`.
 
 ## Tasks
 
@@ -60,3 +64,6 @@ python path/to/task.py
 33. `level3_hard/my_utils.py` and `level3_hard/main.py` — Utility module and menu program
 34. `level3_hard/task34_contact_book.py` — Text-file contact book
 35. `level3_hard/task35_student_marks_analyzer.py` — NumPy student marks analyzer
+
+### Level 4: Capstone (36)
+36. `level4_capstone/sales_analysis.py` and `level4_capstone/sales.csv` — Sales data analysis mini project

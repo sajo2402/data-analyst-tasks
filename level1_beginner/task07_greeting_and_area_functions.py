@@ -1,4 +1,5 @@
 """Return greeting and area values through reusable functions."""
+# Area functions return values so callers choose how to display them.
 def greet(name, greeting="Hello"):
     return f"{greeting}, {name}!"
 
@@ -10,6 +11,5 @@ def area_circle(radius):
 
 print(greet("Asha"))
 print(greet("Ravi", greeting="Good morning"))
-print(greet("Meena", "Hi"))
 print("Area of rectangle:", area_rect(10, 5))
 print("Area of circle:", area_circle(5))

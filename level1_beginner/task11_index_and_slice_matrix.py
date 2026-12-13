@@ -1,6 +1,7 @@
 """Use NumPy indexing and slicing to extract parts of a 5x5 matrix."""
 import numpy as np
 
+# Rows and columns use zero-based indexes.
 arr = np.arange(1, 26).reshape(5, 5)
 print("(a)", arr[0, :])
 print("(b)", arr[:, 4])

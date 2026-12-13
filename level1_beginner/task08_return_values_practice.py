@@ -1,4 +1,5 @@
 """Practice functions that return values and tuples."""
+# Compare values directly in max_of_three instead of calling max().
 def is_even(n):
     return n % 2 == 0
 
@@ -26,9 +27,6 @@ def min_max(lst):
             largest = value
     return smallest, largest
 
-print(is_even(10))
-print(square(7))
-print(cube(3))
-print(max_of_three(4, 19, 8))
+print(f"is_even(10) -> {is_even(10)} | square(7) -> {square(7)} | max_of_three(4, 19, 8) -> {max_of_three(4, 19, 8)}")
 smallest, largest = min_max([5, 2, 9])
-print((smallest, largest))
+print(f"min_max([5, 2, 9]) -> {(smallest, largest)}")

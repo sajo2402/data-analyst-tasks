@@ -1,4 +1,5 @@
 """Practice string and list slicing with ten examples."""
+# Slices use an exclusive end index and may include a step.
 text = 'DataAnalystTraining2026'
 nums = list(range(10, 110, 10))
 print("(a)", text[:4])

@@ -1,6 +1,7 @@
 """Create a student CSV, calculate averages, and write a result report."""
 import csv
 
+# Regenerate the input file so the example remains reproducible.
 source = "students.csv"
 with open(source, "w", newline="", encoding="utf-8") as file:
     writer = csv.writer(file)

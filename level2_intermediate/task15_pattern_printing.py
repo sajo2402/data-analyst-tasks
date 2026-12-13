@@ -1,4 +1,5 @@
 """Print several patterns using nested loops."""
+# N controls the height of all four patterns.
 n = 4
 print("Right-angle triangle")
 for i in range(1, n + 1):

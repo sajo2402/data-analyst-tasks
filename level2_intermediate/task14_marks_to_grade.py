@@ -1,4 +1,5 @@
 """Convert marks and attendance into a grade and eligibility result."""
+# Low attendance takes precedence over assigning a grade.
 marks = int(input())
 attendance = float(input())
 if marks < 0 or marks > 100:
